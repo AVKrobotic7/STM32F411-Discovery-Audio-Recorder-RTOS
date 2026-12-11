@@ -1,10 +1,6 @@
 # STM32F411E-DISCO (MB1115D) — Real-Time FreeRTOS Audio Recorder & Loopback Node
 
-![MCU](https://shields.io)
-![Board](https://shields.io)
-![RTOS](https://shields.io)
-![Audio](https://shields.io)
-![Storage](https://shields.io)
+
 
 A multitasking real-time digital audio node and voice recorder built on the **STM32F411E-DISCO (MB1115D)** discovery board. The system captures a digital PDM stream from the onboard **MP45DT02** MEMS microphone, converts it to PCM using the hardware-optimized **ST PDM2PCM** library, outputs live audio to the **CS43L22** DAC (headphone jack), and records standard WAV files onto a **USB Flash Drive (FAT32)** with automatic **RTC** timestamp filenames (`AUD1322.WAV`).
 
