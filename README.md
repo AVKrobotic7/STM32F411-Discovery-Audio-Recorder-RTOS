@@ -12,8 +12,13 @@ It features on-the-fly bit-depth switching (**16-bit** ↔ **8-bit** for 2× mem
 
 > *Place photos of your assembled board, ST7735 display, external buttons, and USB OTG flash drive into the `docs/` folder of your repository and uncomment the links below:*
 > ```markdown
-> ![Hardware Setup](docs/board_setup.jpg)
-> ![ST7735 Display UI](docs/display_ui.jpg)
+| assembled board, ST7735 display, external buttons, and USB | 
+| :---: |
+| ![Hardware Setup](docs/board_setup.png) | 
+
+| Display 1: RECORD | Display 2: STOP |  Display 4: PLAY | 
+| :---: | :---: | :---: |
+| ![Screen 1](docs/display_ui2.png) |![ Screen 2](docs/display_ui1.png) | ![ Screen 3](docs/display_ui.png) |)
 > ```
 
 ---
